@@ -96,3 +96,5 @@ footer>a:hover{color:#ff7857}
 .project-status.final-year{margin-bottom:1rem;color:#c4a8ff;border-color:rgba(157,111,255,.48);background:rgba(119,70,224,.16);box-shadow:0 0 22px rgba(129,76,245,.12)}
 .project-status.final-year:before{content:"";width:5px;height:5px;margin-right:.42rem;border-radius:50%;background:#aa80ff;box-shadow:0 0 8px #a678ff}
 .visual-project-card .project-status{margin-bottom:0}
+
+.credentials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}.credentials-grid article{padding:1.5rem;border:1px solid rgba(255,255,255,.09);border-radius:12px;background:rgba(23,23,24,.94)}.credentials-grid small{color:#d9684d;font:700 .5rem var(--mono);letter-spacing:.1em}.credentials-grid h3{margin:.7rem 0;font-size:1.05rem}.credentials-grid p{color:#929292;font-size:.85rem}@media(max-width:850px){.credentials-grid{grid-template-columns:1fr 1fr}}@media(max-width:550px){.credentials-grid{grid-template-columns:1fr}}
