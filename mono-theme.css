@@ -31,3 +31,20 @@ body{background-color:var(--bg);background-image:linear-gradient(rgba(255,255,25
   .site-header nav{position:absolute;inset:auto;top:64px;left:0;width:100%;height:calc(100vh - 88px);border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(11,11,12,.98);transform:translateX(120%)}
   .site-header nav.open{transform:translateX(0)}
 }
+
+/* Restore the animated identity-scan portrait treatment. */
+.hero-visual{width:min(390px,100%);margin-top:0}
+.hero-visual:before,.hero-visual:after{display:none}
+.status-card{padding:12px;border:1px solid rgba(255,103,64,.3);border-radius:18px;background:rgba(14,12,14,.88);box-shadow:0 26px 70px rgba(0,0,0,.55),0 0 45px rgba(255,103,64,.08);transform:rotate(1deg)}
+.status-head{display:flex;justify-content:space-between;padding:.35rem .3rem .8rem;color:#888;font:400 .52rem var(--mono)}
+.status-live{color:#ff6740}
+.portrait-wrap{position:relative;border-radius:11px;overflow:hidden;background:#65150e;filter:saturate(.92) contrast(1.05)}
+.portrait-wrap img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
+.portrait-wrap:after{background:linear-gradient(180deg,transparent 58%,rgba(8,7,8,.5)),repeating-linear-gradient(0deg,transparent 0 3px,rgba(8,7,8,.05) 4px)}
+.scanner{display:block;height:1px;position:absolute;z-index:3;left:0;right:0;background:#ff6740;box-shadow:0 0 15px #ff6740;animation:scan 4s ease-in-out infinite}
+.corner{display:block;position:absolute;z-index:4;width:24px;height:24px;border-color:#fff}.tl{top:10px;left:10px;border-top:2px solid;border-left:2px solid}.tr{top:10px;right:10px;border-top:2px solid;border-right:2px solid}.bl{bottom:10px;left:10px;border-bottom:2px solid;border-left:2px solid}.br{bottom:10px;right:10px;border-bottom:2px solid;border-right:2px solid}
+.status-data{display:block;padding:.8rem .25rem .2rem;color:#888;font:400 .52rem var(--mono)}
+.status-data p{display:flex;justify-content:space-between;padding:.38rem 0;border-bottom:1px solid #292929}.status-data span{color:#666}.status-data b{color:#ff6740;font-weight:400}
+.floating-tag{display:block;border-radius:7px;background:#ff6740;color:#09090a;box-shadow:7px 7px 0 rgba(255,103,64,.12)}.tag-two{background:#f1f1f1;color:#09090a;box-shadow:7px 7px 0 rgba(255,255,255,.08)}
+@media(max-width:960px){.hero-visual{margin-top:4rem}}
+@media(max-width:650px){.hero-visual{width:min(86vw,380px);margin-top:3rem}.floating-tag{display:none}}
