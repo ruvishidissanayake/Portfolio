@@ -4,6 +4,10 @@ const nav = document.querySelector('#site-nav');
 const navLinks = [...document.querySelectorAll('#site-nav a[href^="#"]')];
 const glow = document.querySelector('.cursor-glow');
 
+window.addEventListener('load', () => {
+  window.setTimeout(() => document.querySelector('.site-loader')?.classList.add('is-hidden'), 900);
+});
+
 const closeMenu = () => {
   nav.classList.remove('open');
   document.body.classList.remove('menu-open');
