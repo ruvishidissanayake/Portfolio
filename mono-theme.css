@@ -48,3 +48,16 @@ body{background-color:var(--bg);background-image:linear-gradient(rgba(255,255,25
 .floating-tag{display:block;border-radius:7px;background:#ff6740;color:#09090a;box-shadow:7px 7px 0 rgba(255,103,64,.12)}.tag-two{background:#f1f1f1;color:#09090a;box-shadow:7px 7px 0 rgba(255,255,255,.08)}
 @media(max-width:960px){.hero-visual{margin-top:4rem}}
 @media(max-width:650px){.hero-visual{width:min(86vw,380px);margin-top:3rem}.floating-tag{display:none}}
+
+/* Restrained portrait-red accents for the monochrome system. */
+.site-header nav a:hover,.site-header nav a.active{color:#ff7857;border-color:#ff6740}
+.eyebrow,.section-index,.project-number,.project-kicker,.card-top,.timeline-type,.group-number{color:#d9684d}
+.pulse{background:#ff6740;box-shadow:0 0 0 4px rgba(255,103,64,.09)}
+.button-primary{background:#f1f1f1;border-color:#ff6740;box-shadow:inset 3px 0 #ff6740}
+.button-ghost:hover{border-color:#ff6740;color:#ff8a6b}
+.signal-row span{border-color:rgba(255,103,64,.2)}
+.project-feature:hover,.project-card:hover,.skill-group:hover{border-color:rgba(255,103,64,.48)}
+.timeline-dot{border-color:#ff6740;box-shadow:0 0 0 4px rgba(255,103,64,.07)}
+.cert-strip>p{color:#d9684d}
+.contact-links a:hover{border-color:#ff6740;color:#ff8a6b}
+footer>a:hover{color:#ff7857}
