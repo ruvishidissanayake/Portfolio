@@ -72,3 +72,13 @@ footer>a:hover{color:#ff7857}
 @media(max-width:1050px){.codecraft-card{grid-column:span 2}}
 @media(max-width:650px){.codecraft-card{grid-column:auto}.project-card-image{height:180px}.codecraft-card>div:not(.project-card-image),.codecraft-card>.tech-list{margin-left:1.4rem;margin-right:1.4rem}.codecraft-card>.tech-list{margin-bottom:1.4rem}}
 .project-grid .codecraft-card{grid-column:1/-1}
+
+/* Keep image-led projects perfectly aligned with the standard card grid. */
+.project-grid .visual-project-card{grid-column:auto;min-height:400px;padding:2rem}
+.visual-project-card>div:not(.project-card-image),.visual-project-card>.tech-list{margin-left:0;margin-right:0}
+.visual-project-card>.tech-list{margin-bottom:0}
+.visual-project-card .project-card-image{height:145px;margin:1.35rem 0;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:#0c0c0e}
+.visual-project-card .project-card-image:after{background:linear-gradient(180deg,transparent 55%,rgba(15,15,16,.48))}
+.visual-project-card .project-card-image img{object-position:center 42%}
+.visual-project-card h3{font-size:clamp(1.55rem,2vw,2rem)}
+@media(max-width:650px){.project-grid .visual-project-card{min-height:390px;padding:1.4rem}.visual-project-card .project-card-image{height:150px;margin:1.15rem 0}}
