@@ -52,3 +52,21 @@ const sectionObserver = new IntersectionObserver(entries => {
 
 sections.forEach(section => sectionObserver.observe(section));
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const tlPreview = document.querySelector('#threatlens-preview');
+const tlCaption = document.querySelector('#threatlens-caption');
+const tlTabs = [...document.querySelectorAll('.preview-tabs button')];
+if (tlPreview && tlTabs.length) {
+  tlTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tlTabs.forEach(btn => {
+        const active = btn === tab;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+      tlPreview.src = tab.dataset.src;
+      tlPreview.alt = tab.dataset.alt;
+      if (tlCaption) tlCaption.textContent = tab.dataset.caption;
+    });
+  });
+}

@@ -95,6 +95,14 @@ footer>a:hover{color:#ff7857}
 .project-status.academic{color:#c98775;border-color:rgba(217,104,77,.25);background:rgba(217,104,77,.07)}
 .project-status.final-year{margin-bottom:1rem;color:#c4a8ff;border-color:rgba(157,111,255,.48);background:rgba(119,70,224,.16);box-shadow:0 0 22px rgba(129,76,245,.12)}
 .project-status.final-year:before{content:"";width:5px;height:5px;margin-right:.42rem;border-radius:50%;background:#aa80ff;box-shadow:0 0 8px #a678ff}
+.project-status.full-stack{margin-bottom:1rem;color:#7de3f4;border-color:rgba(56,189,248,.42);background:rgba(14,165,233,.13);box-shadow:0 0 22px rgba(14,165,233,.1)}
+.project-status.full-stack:before{content:"";width:5px;height:5px;margin-right:.42rem;border-radius:50%;background:#38bdf8;box-shadow:0 0 8px #38bdf8}
+.threatlens-visual{display:flex;flex-direction:column;gap:.85rem}
+.threatlens-browser img{height:auto;aspect-ratio:1018/619;object-fit:cover;object-position:center top;filter:saturate(.92) contrast(1.03)}
+.preview-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;width:100%;max-width:540px}
+.preview-tabs button{cursor:pointer;padding:.38rem .68rem;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:#141416;color:#9a9a9a;font:700 .5rem var(--mono);letter-spacing:.06em;text-transform:uppercase;transition:border-color .2s ease,color .2s ease,background .2s ease}
+.preview-tabs button:hover{border-color:rgba(56,189,248,.45);color:#f1f1f1}
+.preview-tabs button.is-active{border-color:rgba(56,189,248,.65);background:rgba(14,165,233,.16);color:#7de3f4}
 .visual-project-card .project-status{margin-bottom:0}
 
 .credentials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}.credentials-grid article{padding:1.5rem;border:1px solid rgba(255,255,255,.09);border-radius:12px;background:rgba(23,23,24,.94)}.credentials-grid small{color:#d9684d;font:700 .5rem var(--mono);letter-spacing:.1em}.credentials-grid h3{margin:.7rem 0;font-size:1.05rem}.credentials-grid p{color:#929292;font-size:.85rem}@media(max-width:850px){.credentials-grid{grid-template-columns:1fr 1fr}}@media(max-width:550px){.credentials-grid{grid-template-columns:1fr}}
